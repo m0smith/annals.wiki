@@ -1,0 +1,19 @@
+When I moved from Windows to a Mac, it became necessary to replace OneNote.  I am doing it with a combination of EMACS, Org mode, GNUS, Finder and of course annals.
+
+## Whiteboard
+
+One thing I need is a way to track projects that are active, in-design, being discussed etc.  
+
+The way I am doing this is by adding a project tag to the annals.org (C-c C-q `org-set-tags-command`) with an additional tag for the project state.
+
+To see the projects, use (`annals-projects`) which will list the projects.
+
+Still working on grouping the projects.
+
+## Tracking emails
+
+I use Outlook for email but they are deleted after 90 days.  I am dragging emails to the proper annals folder using Finder.
+
+Use (`annals-gnus-group`) to see a sane list of emails in the folder.  
+
+Still working on how not to delete the GNUS group.
