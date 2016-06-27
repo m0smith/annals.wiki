@@ -22,3 +22,5 @@ Still working on how not to delete the GNUS group.
 Dragging the meeting from Outlook to Finder creates an .ics file.  
 
 Need a way to pull the interesting information out of the .ics to a .org file.
+
+Trying https://github.com/simonthum/ical2org
