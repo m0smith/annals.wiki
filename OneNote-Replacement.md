@@ -4,7 +4,7 @@ When I moved from Windows to a Mac, it became necessary to replace OneNote.  I a
 
 One thing I need is a way to track projects that are active, in-design, being discussed etc.  
 
-The way I am doing this is by adding a project tag to the annals.org (C-c C-q `org-set-tags-command`) with an additional tag for the project state.
+The way I am doing this is by adding a project tag to the annals.org (C-c C-q `org-set-tags-command`) with a priority for the project state.
 
 To see the projects, use (`annals-projects`) which will list the projects.
 
