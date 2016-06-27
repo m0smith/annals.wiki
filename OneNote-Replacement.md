@@ -18,3 +18,7 @@ Use (`annals-gnus-group`) to see a sane list of emails in the folder.
 
 Still working on how not to delete the GNUS group.
 
+## Meeting notes
+Dragging the meeting from Outlook to Finder creates an .ics file.  
+
+Need a way to pull the interesting information out of the .ics to a .org file.
