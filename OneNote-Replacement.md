@@ -12,7 +12,7 @@ Still working on grouping the projects.
 
 ## Tracking emails
 
-I use Outlook for email but they are deleted after 90 days.  I am dragging emails to the proper annals folder using Finder.  Use (`annals-browse-file-directory`) to pop up a Finder window for the current directory in EMACS.
+I use Outlook for email but they are deleted after 90 days.  I am dragging emails to the proper annals folder using Finder.  Use (`org-attach-reveal`) to pop up a Finder window in the attachment dir for the current org file.  Requires the ATTACH_DIR property to be set.
 
 Use (`annals-gnus-group`) to see a sane list of emails in the folder.  
 
