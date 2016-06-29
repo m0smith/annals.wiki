@@ -30,6 +30,7 @@ Dragging the meeting from Outlook to Finder creates an .ics file.  Running https
 
 Still need to automate there conversion
 Still need to format the invitees better
+Still need to pull the .ics into the annals.org file using `org-capture` in some fashion.  I would like it to have a ICS meeting template that then queires for the file name, adds it to a *Meetings section of the annals.org
 
 Reference
 
