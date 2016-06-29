@@ -1,14 +1,21 @@
 When I moved from Windows to a Mac, it became necessary to replace OneNote.  I am doing it with a combination of EMACS, Org mode, GNUS, Finder and of course annals.
 
+NOTE:  I had no idea of all the capabilities of org-mode when I started this.
+
 ## Whiteboard
 
 One thing I need is a way to track projects that are active, in-design, being discussed etc.  
 
-The way I am doing this is by adding a project tag to the annals.org (C-c C-q `org-set-tags-command`) with a priority for the project state.
+I have setup a set up TODO states using `org-todo-keywords`
+```
+((sequence "TODO(t)" "DESIGN(d)" "IMPLEMENTATION(i)" "FUTURE(f)" "FOLLOWUP" "|" "DONE(x!)" "HELD(h@)" "CANCELED(c@)"))
+```
+This allows random sections of the annals.org file to be marked for review.
 
 To see the projects, use (`annals-projects`) which will list the projects.
 
-Still working on grouping the projects.
+Still need to have refresh work on the projects page as it loses org-agenda-files
+
 
 ## Tracking emails
 
