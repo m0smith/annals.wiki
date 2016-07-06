@@ -25,8 +25,14 @@ Use (`annals-gnus-group`) to see a sane list of emails in the folder.
 
 Still working on how not to delete the GNUS group.
 
+## Contacts
+
+Any link that is a mailto is considered a contact like `[[mailto:bilbo.baggins@theshire.org][Bilbo Baggins]]`.  Use ('annals-contact-insert`) to add a contact to the current annal file.  Use C-c C-c on an email address to convert it to a contact.
+
 ## Meeting notes
-Dragging the meeting from Outlook to Finder creates an .ics file.  Running https://github.com/m0smith/dotfiles/blob/master/bin/ics2org.awk will convert it into a .org file.  
+Dragging the meeting from Outlook to Finder creates an .ics file.  Running (`annals-capture-ics`) will import the ICS file into the current org.  Pressing C-c C-c on an ATTENDEE line will convert it to a contact.
+
+Running https://github.com/m0smith/dotfiles/blob/master/bin/ics2org.awk will convert it into a .org file.  
 
 Still need to automate there conversion
 Still need to format the invitees better
@@ -35,3 +41,4 @@ Still need to pull the .ics into the annals.org file using (`org-capture`) in so
 Reference
 
 Trying https://github.com/simonthum/ical2org
+
