@@ -12,7 +12,7 @@ I have setup a set up TODO states using `org-todo-keywords`
 ```
 This allows random sections of the annals.org file to be marked for review.
 
-To see the projects, use (`annals-projects`) which will list the projects.
+To see the projects, use (`annals-agenda`) which will list the projects.
 
 Still need to have refresh work on the projects page as it loses `org-agenda-files` value
 
