@@ -27,7 +27,8 @@ Still working on how not to delete the GNUS group.
 
 ## Contacts
 
-Any link that is a mailto is considered a contact like `[[mailto:bilbo.baggins@theshire.org][Bilbo Baggins]]`.  Use (`annals-contact-insert`) to add a contact to the current annal file.  Use C-c C-c on an email address to convert it to a contact.
+Any link that is a mailto is considered a contact like `[[mailto:bilbo.baggins@theshire.org][Bilbo Baggins]]`.  Use (`annals-contact-insert`) to add a contact to the current annal file.  This can be done by typing an `@` by itself and hitting C-c C-c.  Use C-c C-c on an email address to convert it to a contact.
+
 
 ## Meeting notes
 Dragging the meeting from Outlook to Finder creates an .ics file.  Running (`annals-capture-ics`) will import the ICS file into the current org.  Pressing C-c C-c on an ATTENDEE line will convert it to a contact.
